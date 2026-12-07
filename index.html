@@ -216,20 +216,48 @@
 
   /* important notice */
   .notice {
-    background: #fff4e5;
-    border: 2px solid #d9534f;
-    border-left-width: 8px;
-    border-radius: 6px;
-    padding: 14px 18px;
-    margin-bottom: 20px;
+    background: #fff1f0;
+    border: 3px solid #d9342b;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 10px rgba(217,52,43,0.25);
   }
-  .notice p { font-size: 0.95rem; }
+  .notice p { font-size: 0.95rem; margin-bottom: 8px; }
+  .notice .notice-label {
+    display: inline-block;
+    background: #d9342b;
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 2px 12px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
   .notice .notice-title {
     color: #b52b27;
     font-weight: bold;
+    font-size: 1.35rem;
+    line-height: 1.5;
     margin-bottom: 4px;
   }
-  .notice strong { color: #b52b27; }
+  .notice .notice-deadline {
+    color: #b52b27;
+    font-weight: bold;
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+  }
+  .notice .notice-btn {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 12px 24px;
+    background: #d9342b;
+    color: #fff !important;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+  }
+  .notice .notice-btn:hover { background: #b52b27; }
 
   /* CTA */
   .btn {
@@ -305,6 +333,17 @@
 </header>
 
 <div class="page">
+
+  <div class="notice" id="important">
+    <p class="notice-label">【重要】</p>
+    <p class="notice-title">早稲田大学外から会場にお越しの方は、会場参加登録が必要です</p>
+    <p class="notice-deadline">登録締切：12月17日（木）</p>
+    <p>
+      12月25日は大学の休日扱いとなり、学外の方が会場を利用するには入講申請が必要で、申請に参加者名簿（氏名・所属）が必要なためです。<br>
+      早稲田大学の方、およびオンライン参加の方は、この登録は不要です（オンライン参加の方はZoom登録をお願いします）。
+    </p>
+    <a class="notice-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdEBF-stlL1a-NlcJkKKkTPWnQePg8tkSwm3-_HbYJqaHMcpw/viewform" target="_blank" rel="noopener noreferrer">会場参加登録フォームを開く（早稲田大学外の方）</a>
+  </div>
 
   <nav>
     <a href="#about">セミナーについて</a>
@@ -394,7 +433,7 @@
           <li><a href="https://jsiam.org/">日本応用数理学会</a></li>
           <li><a href="https://sites.google.com/ml.jsiam.org/mepa/">行列・固有値問題の解法とその応用</a> 研究部会</li>
           <li><a href="https://sites.google.com/ml.jsiam.org/scna/">科学技術計算と数値解析</a> 研究部会</li>
-          <li><a href="http://qoc.jsiam.org/">計算の品質</a> 研究部会</li>
+          <li><a href="https://sites.google.com/ml.jsiam.org/qoc/">計算の品質</a> 研究部会</li>
         </ul>
       </div>
       <div>
@@ -414,13 +453,9 @@
     <p style="margin-bottom:16px;">
       オンライン参加の方は、Zoomの参加登録をお願いいたします。登録された方に、ZoomミーティングURLをメールにてお送りします。
     </p>
-    <div class="notice">
-      <p class="notice-title">【重要】早稲田大学外から会場にお越しの方へ</p>
-      <p>
-        <strong>会場参加登録をお願いいたします（12月17日（木）まで）。</strong><br>
-        12月25日は大学の休日扱いとなり、学外の方の入講申請に参加者名簿（氏名・所属）が必要なためです。
-      </p>
-    </div>
+    <p style="margin-bottom:16px;">
+      早稲田大学外から会場にお越しの方は、<strong style="color:#b52b27;">会場参加登録（12月17日（木）まで）が必要です。</strong>詳しくはページ上部の【重要】をご覧ください。
+    </p>
     <a class="btn" href="https://list-waseda-jp.zoom.us/meeting/register/BK6yYSzGS4SKnopuSHM7hw" target="_blank" rel="noopener noreferrer">参加登録フォーム（オンライン参加）</a>
     <a class="btn" style="margin-left:8px;" href="https://docs.google.com/forms/d/e/1FAIpQLSdEBF-stlL1a-NlcJkKKkTPWnQePg8tkSwm3-_HbYJqaHMcpw/viewform" target="_blank" rel="noopener noreferrer">会場参加登録（早稲田大学外の方）</a>
     <ol class="notes">
